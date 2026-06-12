@@ -1,0 +1,1 @@
+console.log("Smart Career Roadmap Platform Loaded");
